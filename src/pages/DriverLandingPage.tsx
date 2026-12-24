@@ -371,11 +371,11 @@ export const DriverLandingPage: React.FC<DriverLandingPageProps> = ({ onNavigate
           >
             {HOW_IT_WORKS_CARDS.map((card, idx) => (
               <div key={idx} className="space-y-4">
-                <div className="aspect-[16/9] w-full rounded-2xl overflow-hidden bg-slate-100 flex items-center justify-center p-4">
+                <div className="aspect-[16/9] w-full rounded-2xl overflow-hidden bg-slate-100">
                   <img
                     src={card.img}
                     alt={card.title}
-                    className="w-full h-full object-contain mix-blend-multiply"
+                    className="w-full h-full object-cover"
                   />
                 </div>
                 <div>
@@ -402,11 +402,11 @@ export const DriverLandingPage: React.FC<DriverLandingPageProps> = ({ onNavigate
                     Trabaja con tranquilidad, seguro incluido y respaldo directo de GALSA.
                   </p>
                 </div>
-                <div className="hidden md:col-span-5 md:h-56 md:flex items-end justify-end overflow-hidden pr-6">
+                <div className="hidden md:col-span-5 md:h-56 md:flex items-end justify-end overflow-hidden">
                   <img
-                    src="/gls/images/choferes/cta-chofer.jpg?v=298"
+                    src="/gls/images/choferes/cta-chofer-banner.jpg?v=299"
                     alt="Maneja con GALSA Rent"
-                    className="w-full h-full object-contain object-right-bottom mix-blend-multiply"
+                    className="w-full h-full object-contain object-right-bottom brightness-[1.09] contrast-[1.05] mix-blend-multiply"
                   />
                 </div>
               </div>
@@ -496,11 +496,11 @@ export const DriverLandingPage: React.FC<DriverLandingPageProps> = ({ onNavigate
           >
             {BENEFITS.map((item, idx) => (
               <div key={idx} className="flex items-start gap-4">
-                <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 aspect-square rounded-2xl overflow-hidden bg-slate-100 shrink-0 p-2 flex items-center justify-center">
+                <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 aspect-square rounded-2xl overflow-hidden bg-slate-100 shrink-0 shadow-none">
                   <img
                     src={item.image}
                     alt={item.title}
-                    className="w-full h-full object-contain mix-blend-multiply"
+                    className="w-full h-full object-cover rounded-2xl"
                   />
                 </div>
                 <div className="space-y-1">
@@ -541,6 +541,7 @@ export const DriverLandingPage: React.FC<DriverLandingPageProps> = ({ onNavigate
                 description={step.description}
                 image={step.image}
                 icon={step.icon}
+                imageClassName="w-full h-full object-cover object-center"
               />
             ))}
           </MinimalMobileSlider>
@@ -572,12 +573,12 @@ export const DriverLandingPage: React.FC<DriverLandingPageProps> = ({ onNavigate
               </div>
 
               <div className="w-full lg:w-1/2 flex justify-center lg:justify-end">
-                <div className="relative w-full max-w-[500px] aspect-[16/10] rounded-[20px] sm:rounded-[24px] overflow-hidden bg-slate-100 p-4 sm:p-6 border-0 shadow-none flex items-center justify-center">
+                <div className="relative w-full max-w-[500px] aspect-[16/10] rounded-[20px] sm:rounded-[24px] overflow-hidden bg-slate-100 border-0 shadow-none">
                   <img
-                    src="/gls/images/choferes/cta-chofer.jpg?v=298"
+                    src="/gls/images/choferes/cta-chofer-banner.jpg?v=299"
                     alt="Empieza a manejar hoy con GALSA Rent"
                     loading="lazy"
-                    className="w-full h-full object-contain object-center mix-blend-multiply"
+                    className="w-full h-full object-cover object-center"
                   />
                 </div>
               </div>

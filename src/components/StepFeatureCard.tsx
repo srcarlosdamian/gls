@@ -6,6 +6,7 @@ interface StepFeatureCardProps {
   image: string;
   icon: React.ComponentType<{ className?: string; strokeWidth?: string | number }>;
   aspectClassName?: string;
+  imageClassName?: string;
   className?: string;
 }
 
@@ -16,6 +17,7 @@ export const StepFeatureCard: React.FC<StepFeatureCardProps> = ({
   image,
   icon: Icon,
   aspectClassName = 'aspect-[16/10] sm:aspect-[4/3]',
+  imageClassName = 'w-full h-full object-contain object-center',
   className = '',
 }) => {
   return (
@@ -26,7 +28,7 @@ export const StepFeatureCard: React.FC<StepFeatureCardProps> = ({
             src={image}
             alt={title}
             loading="lazy"
-            className="w-full h-full object-contain object-center"
+            className={imageClassName}
           />
         </div>
 

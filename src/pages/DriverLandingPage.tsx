@@ -59,17 +59,17 @@ export const DriverLandingPage: React.FC<DriverLandingPageProps> = ({ onNavigate
 
   const HOW_IT_WORKS_CARDS = [
     {
-      img: '/gls/images/choferes/how-1-solicitud.jpg',
+      img: '/gls/images/choferes/how-1-solicitud.jpg?v=298',
       title: 'Envía tu solicitud',
       description: 'Compártenos tu celular, ciudad de residencia y experiencia en plataformas desde el formulario.',
     },
     {
-      img: '/gls/images/choferes/how-2-validacion.jpg',
+      img: '/gls/images/choferes/how-2-validacion.jpg?v=298',
       title: 'Validamos tus documentos',
       description: 'Nuestro equipo te contacta para revisar tu licencia vigente, INE y elegir el mejor plan semanal.',
     },
     {
-      img: '/gls/images/choferes/how-3-genera.jpg',
+      img: '/gls/images/choferes/how-3-genera.jpg?v=298',
       title: 'Recibe tu auto y genera',
       description: 'Firma tu contrato digital, recoge tu unidad en punto oficial y comienza a trabajar.',
     },
@@ -79,37 +79,37 @@ export const DriverLandingPage: React.FC<DriverLandingPageProps> = ({ onNavigate
     {
       title: 'Autos verificados',
       description: 'Unidades revisadas mecánicamente para trabajar sin contratiempos.',
-      image: '/gls/images/choferes/benefit-1-autos.jpg',
+      image: '/gls/images/choferes/benefit-1-autos.jpg?v=298',
       icon: Car,
     },
     {
       title: 'Seguro incluido',
       description: 'Cobertura activa durante tu renta para manejar con tranquilidad.',
-      image: '/gls/images/choferes/benefit-2-seguro.jpg',
+      image: '/gls/images/choferes/benefit-2-seguro.jpg?v=298',
       icon: ShieldCheck,
     },
     {
       title: 'Contrato digital',
       description: 'Condiciones claras y validez legal mercantil sin letras chiquitas.',
-      image: '/gls/images/choferes/benefit-3-contrato.jpg',
+      image: '/gls/images/choferes/benefit-3-contrato.jpg?v=298',
       icon: FileCheck,
     },
     {
       title: 'Tarifas claras',
       description: 'Planes semanales transparentes pensados para maximizar tu ganancia.',
-      image: '/gls/images/choferes/benefit-4-tarifas.jpg',
+      image: '/gls/images/choferes/benefit-4-tarifas.jpg?v=298',
       icon: Wallet,
     },
     {
       title: 'Entrega ágil',
       description: 'Recoge tu vehículo en sucursal oficial con inspección en minutos.',
-      image: '/gls/images/choferes/benefit-5-entrega.jpg',
+      image: '/gls/images/choferes/benefit-5-entrega.jpg?v=298',
       icon: KeyRound,
     },
     {
       title: 'Soporte directo',
       description: 'Atención cercana por WhatsApp y en sucursal cuando la necesites.',
-      image: '/gls/images/choferes/benefit-6-soporte.jpg',
+      image: '/gls/images/choferes/benefit-6-soporte.jpg?v=298',
       icon: Headphones,
     },
   ];
@@ -119,42 +119,42 @@ export const DriverLandingPage: React.FC<DriverLandingPageProps> = ({ onNavigate
       num: 1,
       title: 'Envía tu solicitud',
       description: 'Llena tus datos básicos en la sección Quiero ser chofer.',
-      image: '/gls/images/choferes/how-1-solicitud.jpg',
+      image: '/gls/images/choferes/how-1-solicitud.jpg?v=298',
       icon: Send,
     },
     {
       num: 2,
       title: 'Valida tus documentos',
       description: 'Revisamos tu licencia vigente, INE y comprobante de domicilio.',
-      image: '/gls/images/choferes/how-2-validacion.jpg',
+      image: '/gls/images/choferes/how-2-validacion.jpg?v=298',
       icon: ShieldCheck,
     },
     {
       num: 3,
       title: 'Elige tu plan',
       description: 'Definimos contigo la unidad y el esquema de renta semanal.',
-      image: '/gls/images/choferes/benefit-4-tarifas.jpg',
+      image: '/gls/images/choferes/benefit-4-tarifas.jpg?v=298',
       icon: Sliders,
     },
     {
       num: 4,
       title: 'Firma tu contrato',
       description: 'Firma electrónica desde tu celular en menos de 2 minutos.',
-      image: '/gls/images/choferes/benefit-3-contrato.jpg',
+      image: '/gls/images/choferes/benefit-3-contrato.jpg?v=298',
       icon: CheckCircle2,
     },
     {
       num: 5,
       title: 'Recoge tu unidad',
       description: 'Inspección fotográfica en Plaza 450 y entrega inmediata de llaves.',
-      image: '/gls/images/choferes/benefit-5-entrega.jpg',
+      image: '/gls/images/choferes/benefit-5-entrega.jpg?v=298',
       icon: CalendarCheck,
     },
     {
       num: 6,
       title: 'Comienza a generar',
       description: 'Conéctate a tus plataformas de transporte y genera ingresos.',
-      image: '/gls/images/choferes/how-3-genera.jpg',
+      image: '/gls/images/choferes/how-3-genera.jpg?v=298',
       icon: UserPlus,
     },
   ];
@@ -404,7 +404,7 @@ export const DriverLandingPage: React.FC<DriverLandingPageProps> = ({ onNavigate
                 </div>
                 <div className="hidden md:col-span-5 md:h-56 md:flex items-end justify-end overflow-hidden pr-6">
                   <img
-                    src="/gls/images/choferes/cta-chofer.jpg"
+                    src="/gls/images/choferes/cta-chofer.jpg?v=298"
                     alt="Maneja con GALSA Rent"
                     className="w-full h-full object-contain object-right-bottom mix-blend-multiply"
                   />
@@ -574,7 +574,7 @@ export const DriverLandingPage: React.FC<DriverLandingPageProps> = ({ onNavigate
               <div className="w-full lg:w-1/2 flex justify-center lg:justify-end">
                 <div className="relative w-full max-w-[500px] aspect-[16/10] rounded-[20px] sm:rounded-[24px] overflow-hidden bg-slate-100 p-4 sm:p-6 border-0 shadow-none flex items-center justify-center">
                   <img
-                    src="/gls/images/choferes/cta-chofer.jpg"
+                    src="/gls/images/choferes/cta-chofer.jpg?v=298"
                     alt="Empieza a manejar hoy con GALSA Rent"
                     loading="lazy"
                     className="w-full h-full object-contain object-center mix-blend-multiply"

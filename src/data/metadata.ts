@@ -238,6 +238,16 @@ export const STATIC_ROUTES_METADATA: Record<string, RouteMetadata> = {
     ogImage: DEFAULT_OG_IMAGE,
     noIndex: true,
   },
+  '/quiero-ser-chofer': {
+    title: 'Quiero ser chofer | GALSA Rent',
+    description: 'Renta un auto de GALSA para trabajar en plataformas de transporte. Envía tu solicitud en línea.',
+    focusKeyword: 'quiero ser chofer galsa rent',
+    canonical: `${SITE_URL}/quiero-ser-chofer`,
+    ogTitle: 'Quiero ser chofer | GALSA Rent',
+    ogDescription: 'Renta un auto de GALSA para trabajar en plataformas de transporte. Envía tu solicitud en línea.',
+    ogImage: DEFAULT_OG_IMAGE,
+    noIndex: false,
+  },
   '/seo': {
     title: 'Visor y Auditor SEO | GALSA Rent',
     description: 'Previsualización en tiempo real de Google SERP, frases clave, Open Graph y auditoría SEO de GALSA Rent.',

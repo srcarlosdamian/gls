@@ -38,6 +38,7 @@ import { DesignSystemPage } from './pages/DesignSystemPage';
 import { EmailsPage } from './pages/EmailsPage';
 import { AdminPage } from './pages/AdminPage';
 import { HostRegistrationPage } from './pages/HostRegistrationPage';
+import { DriverApplicationPage } from './pages/DriverApplicationPage';
 
 import { VEHICLES, findVehicleBySlugOrUuid } from './data/vehicles';
 import { Vehicle, SearchState } from './types/vehicle';
@@ -366,6 +367,11 @@ export const App: React.FC = () => {
             onNavigate={navigateTo}
             onBack={() => navigateTo('/anfitriones')}
           />
+        )}
+
+        {/* ROUTE 3.2: QUIERO SER CHOFER PAGE */}
+        {currentPath === '/quiero-ser-chofer' && (
+          <DriverApplicationPage onNavigate={navigateTo} />
         )}
 
         {/* ROUTE 4: CONFIANZA PAGE */}

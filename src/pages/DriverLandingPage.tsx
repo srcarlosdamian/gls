@@ -406,7 +406,7 @@ export const DriverLandingPage: React.FC<DriverLandingPageProps> = ({ onNavigate
                   <img
                     src="/gls/images/choferes/cta-chofer-banner.jpg?v=299"
                     alt="Maneja con GALSA Rent"
-                    className="w-full h-full object-contain object-right-bottom brightness-[1.09] contrast-[1.05] mix-blend-multiply"
+                    className="w-full h-full object-contain object-right-bottom brightness-[1.14] contrast-[1.06] mix-blend-multiply [mask-image:linear-gradient(to_right,transparent_0%,black_22%)]"
                   />
                 </div>
               </div>

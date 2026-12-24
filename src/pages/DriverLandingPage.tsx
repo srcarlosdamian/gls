@@ -402,11 +402,11 @@ export const DriverLandingPage: React.FC<DriverLandingPageProps> = ({ onNavigate
                     Trabaja con tranquilidad, seguro incluido y respaldo directo de GALSA.
                   </p>
                 </div>
-                <div className="hidden md:col-span-5 md:h-56 md:flex items-end justify-end overflow-hidden">
+                <div className="hidden md:col-span-5 md:h-56 md:flex items-center justify-center overflow-hidden pr-4 sm:pr-8">
                   <img
-                    src="/gls/images/choferes/cta-chofer-banner.jpg?v=299"
+                    src="/gls/images/choferes/cta-chofer-banner.jpg?v=2912"
                     alt="Maneja con GALSA Rent"
-                    className="w-full h-full object-contain object-right-bottom brightness-[1.14] contrast-[1.06] mix-blend-multiply [mask-image:linear-gradient(to_right,transparent_0%,black_22%)]"
+                    className="w-full h-full object-contain object-center mix-blend-multiply"
                   />
                 </div>
               </div>

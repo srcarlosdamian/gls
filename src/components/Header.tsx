@@ -213,6 +213,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPath = '/', onNavigate })
   const navLinks = [
     { label: 'RENTA UN AUTO', path: '/catalogo' },
     { label: 'PON TU AUTO A TRABAJAR', path: '/anfitriones' },
+    { label: 'QUIERO SER CHOFER', path: '/quiero-ser-chofer' },
     { label: 'NOSOTROS', path: '/nosotros' },
   ];
 
@@ -432,8 +433,8 @@ export const Header: React.FC<HeaderProps> = ({ currentPath = '/', onNavigate })
 
           {/* Right Group: Navigation links aligned next to Account buttons (visible only on desktop lg+) */}
           <div className="hidden lg:flex items-center gap-6 lg:gap-8">
-            {/* Desktop Navigation Links (Figma: text-[14px], font-heading, font-semibold) */}
-            <nav className="flex items-center space-x-6 text-[14px] leading-none font-heading font-semibold tracking-normal" aria-label="Navegación principal">
+            {/* Desktop Navigation Links */}
+            <nav className="flex items-center space-x-4 xl:space-x-5 text-[12px] xl:text-[13px] leading-none font-heading font-semibold tracking-normal whitespace-nowrap" aria-label="Navegación principal">
               {navLinks.map((item) => {
                 const isActive = currentPath === item.path;
                 return (

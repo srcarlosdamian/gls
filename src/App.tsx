@@ -288,6 +288,7 @@ export const App: React.FC = () => {
     currentPath.startsWith('/reservar/') ||
     currentPath === '/catalogo' ||
     currentPath === '/anfitriones' ||
+    currentPath === '/quiero-ser-chofer' ||
     currentPath === '/anfitriones/registro' ||
     currentPath === '/confianza' ||
     currentPath === '/faq' ||

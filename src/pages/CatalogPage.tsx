@@ -1025,9 +1025,9 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({
               <img
                 src="/gls/images/supabase/nocode-1793770120055-0-3434.webp"
                 alt="Maneja con GALSA"
-                className="absolute -top-3 -right-8 w-44 sm:w-48 h-auto object-contain pointer-events-none select-none"
+                className="absolute -top-3 -right-8 w-44 sm:w-48 h-auto object-contain mix-blend-multiply pointer-events-none select-none"
               />
-              <div className="relative z-10 max-w-[64%] text-left">
+              <div className="relative z-10 max-w-[58%] text-left">
                 <span className="block text-xs font-heading font-semibold text-slate-800">
                   Maneja con GALSA
                 </span>

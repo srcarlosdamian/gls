@@ -575,10 +575,10 @@ export const DriverLandingPage: React.FC<DriverLandingPageProps> = ({ onNavigate
               <div className="w-full lg:w-1/2 flex justify-center lg:justify-end">
                 <div className="relative w-full max-w-[500px] aspect-[16/10] rounded-[20px] sm:rounded-[24px] overflow-hidden bg-slate-100 border-0 shadow-none">
                   <img
-                    src="/gls/images/choferes/cta-chofer-banner.jpg?v=299"
+                    src="/gls/images/choferes/cta-chofer.jpg?v=298"
                     alt="Empieza a manejar hoy con GALSA Rent"
                     loading="lazy"
-                    className="w-full h-full object-cover object-center"
+                    className="w-full h-full object-cover object-[20%_68%]"
                   />
                 </div>
               </div>

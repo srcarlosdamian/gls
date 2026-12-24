@@ -394,7 +394,7 @@ export const DriverLandingPage: React.FC<DriverLandingPageProps> = ({ onNavigate
           <div className="mt-20 sm:mt-28 space-y-6">
             <div className="relative rounded-[24px] bg-cta-50 overflow-hidden">
               <div className="grid grid-cols-1 md:grid-cols-12 items-center">
-                <div className="md:col-span-7 p-6 sm:p-10 space-y-2.5 text-left">
+                <div className="md:col-span-6 p-6 sm:p-10 lg:p-12 space-y-2.5 text-left">
                   <h3 className="text-2xl sm:text-3xl lg:text-[34px] font-heading font-extrabold text-ink-900 tracking-tight leading-[1.15]">
                     Planes semanales claros y<br className="hidden sm:inline" /> unidades listas para ruta
                   </h3>
@@ -402,9 +402,9 @@ export const DriverLandingPage: React.FC<DriverLandingPageProps> = ({ onNavigate
                     Trabaja con tranquilidad, seguro incluido y respaldo directo de GALSA.
                   </p>
                 </div>
-                <div className="hidden md:col-span-5 md:h-56 md:flex items-center justify-center overflow-hidden pr-4 sm:pr-8">
+                <div className="hidden md:col-span-6 md:h-64 lg:h-72 md:flex items-center justify-center overflow-hidden py-4 pr-4 sm:pr-8">
                   <img
-                    src="/gls/images/choferes/cta-chofer-banner.jpg?v=2912"
+                    src="/gls/images/choferes/cta-chofer-banner.jpg?v=2914"
                     alt="Maneja con GALSA Rent"
                     className="w-full h-full object-contain object-center mix-blend-multiply"
                   />

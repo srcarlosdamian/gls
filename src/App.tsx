@@ -39,6 +39,7 @@ import { EmailsPage } from './pages/EmailsPage';
 import { AdminPage } from './pages/AdminPage';
 import { HostRegistrationPage } from './pages/HostRegistrationPage';
 import { DriverApplicationPage } from './pages/DriverApplicationPage';
+import { DriverLandingPage } from './pages/DriverLandingPage';
 
 import { VEHICLES, findVehicleBySlugOrUuid } from './data/vehicles';
 import { Vehicle, SearchState } from './types/vehicle';
@@ -288,6 +289,7 @@ export const App: React.FC = () => {
     currentPath.startsWith('/reservar/') ||
     currentPath === '/catalogo' ||
     currentPath === '/anfitriones' ||
+    currentPath === '/choferes' ||
     currentPath === '/quiero-ser-chofer' ||
     currentPath === '/anfitriones/registro' ||
     currentPath === '/confianza' ||
@@ -370,7 +372,10 @@ export const App: React.FC = () => {
           />
         )}
 
-        {/* ROUTE 3.2: QUIERO SER CHOFER PAGE */}
+        {/* ROUTE 3.2: CHOFERES LANDING & QUIERO SER CHOFER FORM */}
+        {currentPath === '/choferes' && (
+          <DriverLandingPage onNavigate={navigateTo} />
+        )}
         {currentPath === '/quiero-ser-chofer' && (
           <DriverApplicationPage onNavigate={navigateTo} />
         )}

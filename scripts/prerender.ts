@@ -224,6 +224,7 @@ const staticPages = [
   { route: '/nosotros', schema: null },
   { route: '/anfitriones', schema: getHostSchemaJson() },
   { route: '/anfitriones/registro', schema: null },
+  { route: '/choferes', schema: null },
   { route: '/quiero-ser-chofer', schema: null },
   { route: '/confianza', schema: null },
   { route: '/faq', schema: getFaqSchemaJson() },

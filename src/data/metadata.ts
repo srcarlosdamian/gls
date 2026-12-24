@@ -238,6 +238,16 @@ export const STATIC_ROUTES_METADATA: Record<string, RouteMetadata> = {
     ogImage: DEFAULT_OG_IMAGE,
     noIndex: true,
   },
+  '/choferes': {
+    title: 'Maneja con GALSA — Renta un auto para plataformas | GALSA Rent',
+    description: 'Renta un auto de GALSA para trabajar en plataformas de transporte con seguro incluido y contrato digital.',
+    focusKeyword: 'maneja con galsa rentar auto chofer',
+    canonical: `${SITE_URL}/choferes`,
+    ogTitle: 'Maneja con GALSA | GALSA Rent',
+    ogDescription: 'Renta un auto de GALSA para trabajar en plataformas de transporte con seguro incluido y contrato digital.',
+    ogImage: DEFAULT_OG_IMAGE,
+    noIndex: false,
+  },
   '/quiero-ser-chofer': {
     title: 'Quiero ser chofer | GALSA Rent',
     description: 'Renta un auto de GALSA para trabajar en plataformas de transporte. Envía tu solicitud en línea.',

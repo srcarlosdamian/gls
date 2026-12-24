@@ -212,8 +212,8 @@ export const Header: React.FC<HeaderProps> = ({ currentPath = '/', onNavigate })
 
   const navLinks = [
     { label: 'RENTA UN AUTO', path: '/catalogo' },
-    { label: 'PON TU AUTO A TRABAJAR', path: '/anfitriones' },
-    { label: 'QUIERO SER CHOFER', path: '/quiero-ser-chofer' },
+    { label: 'RENTA TU AUTO', path: '/anfitriones' },
+    { label: 'CONDUCE', path: '/choferes' },
     { label: 'NOSOTROS', path: '/nosotros' },
   ];
 

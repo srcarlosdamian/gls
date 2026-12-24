@@ -378,7 +378,7 @@ export const AccountPage: React.FC<AccountPageProps> = ({
           <div className="bg-cta-50/60 border-0 rounded-xl sm:rounded-2xl px-3.5 py-2.5 sm:p-5 flex items-center justify-between gap-3 sm:gap-4">
             <div className="flex items-center gap-3.5 min-w-0">
               <img
-                src="/galsa-rent/images/cuenta/completa-perfil-lapiz.png"
+                src="/gls/images/cuenta/completa-perfil-lapiz.png"
                 alt="Completa tu perfil"
                 className="hidden sm:block w-12 h-12 object-contain shrink-0"
               />

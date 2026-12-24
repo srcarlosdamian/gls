@@ -988,6 +988,69 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({
           </div>
         </div>
 
+        {/* Banners promocionales: Anfitriones GALSA y Maneja con GALSA */}
+        <section className="mt-10 -mx-4 px-4 sm:mx-0 sm:px-0">
+          <div className="flex gap-3.5 overflow-x-auto pb-2 snap-x snap-mandatory sm:grid sm:grid-cols-2 sm:gap-5 sm:overflow-visible no-scrollbar">
+            {/* Banner 1: Pon tu auto a trabajar */}
+            <div className="relative overflow-hidden rounded-[24px] bg-[#DDEAFF] p-6 w-[82vw] max-w-[330px] sm:w-auto sm:max-w-none shrink-0 snap-start flex flex-col justify-between min-h-[215px]">
+              <img
+                src="/gls/images/supabase/nocode-1793603910333-0-348390.webp"
+                alt="Anfitriones GALSA"
+                className="absolute -top-3 -right-8 w-44 sm:w-48 h-auto object-contain pointer-events-none select-none"
+              />
+              <div className="relative z-10 max-w-[64%] text-left">
+                <span className="block text-xs font-heading font-semibold text-slate-800">
+                  Anfitriones GALSA
+                </span>
+                <h3 className="mt-1 text-lg sm:text-xl font-heading font-extrabold text-slate-900 leading-tight">
+                  Pon tu auto a trabajar
+                </h3>
+                <p className="mt-2 text-xs sm:text-sm font-sans text-slate-600 leading-relaxed">
+                  Fija tu tarifa por día y recibe el 100% con conductores verificados.
+                </p>
+              </div>
+              <div className="relative z-10 pt-5 text-left">
+                <button
+                  type="button"
+                  onClick={() => onNavigate && onNavigate('/anfitriones/registro')}
+                  className="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-cta hover:bg-cta-600 text-white text-xs sm:text-sm font-heading font-semibold transition-colors cursor-pointer"
+                >
+                  Publicar mi auto
+                </button>
+              </div>
+            </div>
+
+            {/* Banner 2: Quiero ser chofer */}
+            <div className="relative overflow-hidden rounded-[24px] bg-[#DDEAFF] p-6 w-[82vw] max-w-[330px] sm:w-auto sm:max-w-none shrink-0 snap-start flex flex-col justify-between min-h-[215px]">
+              <img
+                src="/gls/images/supabase/nocode-1793770120055-0-3434.webp"
+                alt="Maneja con GALSA"
+                className="absolute -top-3 -right-8 w-44 sm:w-48 h-auto object-contain pointer-events-none select-none"
+              />
+              <div className="relative z-10 max-w-[64%] text-left">
+                <span className="block text-xs font-heading font-semibold text-slate-800">
+                  Maneja con GALSA
+                </span>
+                <h3 className="mt-1 text-lg sm:text-xl font-heading font-extrabold text-slate-900 leading-tight">
+                  Quiero ser chofer
+                </h3>
+                <p className="mt-2 text-xs sm:text-sm font-sans text-slate-600 leading-relaxed">
+                  Renta un auto de GALSA para trabajar en plataformas de transporte.
+                </p>
+              </div>
+              <div className="relative z-10 pt-5 text-left">
+                <button
+                  type="button"
+                  onClick={() => onNavigate && onNavigate('/quiero-ser-chofer')}
+                  className="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-cta hover:bg-cta-600 text-white text-xs sm:text-sm font-heading font-semibold transition-colors cursor-pointer"
+                >
+                  Quiero ser chofer
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* Sección 1: Guía de renta de autos (Colapsable con chevron) */}
         <section className="mt-10 bg-gray-50 rounded-[24px] p-5 sm:p-6 border-0">
           <button
@@ -1021,7 +1084,7 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({
             <div className="bg-white rounded-2xl p-6 border-0 shadow-none">
               <div className="w-12 h-12 rounded-xl overflow-hidden mb-4 bg-slate-50">
                 <img
-                  src="/galsa-rent/images/supabase/nocode-1793600346395-4-background-border-shadow.webp"
+                  src="/gls/images/supabase/nocode-1793600346395-4-background-border-shadow.webp"
                   alt="Sedanes, SUVs y 4x4"
                   className="w-full h-full object-cover"
                   loading="lazy"
@@ -1038,7 +1101,7 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({
             <div className="bg-white rounded-2xl p-6 border-0 shadow-none">
               <div className="w-12 h-12 rounded-xl overflow-hidden mb-4 bg-slate-50">
                 <img
-                  src="/galsa-rent/images/supabase/nocode-1793600346030-3-background-border-shadow-1.webp"
+                  src="/gls/images/supabase/nocode-1793600346030-3-background-border-shadow-1.webp"
                   alt="Requisitos claros y sin sorpresas"
                   className="w-full h-full object-cover"
                   loading="lazy"
@@ -1055,7 +1118,7 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({
             <div className="bg-white rounded-2xl p-6 border-0 shadow-none">
               <div className="w-12 h-12 rounded-xl overflow-hidden mb-4 bg-slate-50">
                 <img
-                  src="/galsa-rent/images/supabase/nocode-1793600345607-2-background-border-shadow-2.webp"
+                  src="/gls/images/supabase/nocode-1793600345607-2-background-border-shadow-2.webp"
                   alt="Entrega oficial y asistencia 24/7"
                   className="w-full h-full object-cover"
                   loading="lazy"

@@ -25,7 +25,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: 'Guías de Ayuda',
     date: '22 Nov 2026',
     readTime: '5 min de lectura',
-    image: '/galsa-rent/images/anfitriones/step-1-registrate.png',
+    image: '/gls/images/anfitriones/step-1-registrate.png',
     author: 'Equipo GALSA Rent',
     content: [
       'Antes de reservar tu vehículo en línea, es normal tener dudas sobre cómo funciona la validación digital, el depósito en garantía o los horarios de entrega. Aquí reunimos las respuestas más importantes para que viajes con total certeza.'
@@ -61,7 +61,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: 'Consejos de Viaje',
     date: '18 Nov 2026',
     readTime: '4 min de lectura',
-    image: '/galsa-rent/images/anfitriones/step-2-valida-identidad.png',
+    image: '/gls/images/anfitriones/step-2-valida-identidad.png',
     author: 'Equipo GALSA Rent',
     content: [
       'Rentar un auto en México ha evolucionado radicalmente gracias a la digitalización. Anteriormente, los mostradores en aeropuertos implicaban largas filas, contratos con letras diminutas y cargos sorpresa que podían duplicar la tarifa inicial cotizada.'
@@ -93,7 +93,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: 'Anfitriones',
     date: '14 Nov 2026',
     readTime: '5 min de lectura',
-    image: '/galsa-rent/images/anfitriones/step-6-cobra.png',
+    image: '/gls/images/anfitriones/step-6-cobra.png',
     author: 'Carlos Damián · Operaciones GALSA',
     content: [
       'Un automóvil particular pasa en promedio más del 85% del tiempo estacionado, generando gastos fijos de tenencia, mantenimiento y seguro. El modelo de anfitrión en GALSA Rent transforma ese activo inactivo en un flujo constante.'
@@ -122,7 +122,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: 'Seguridad & Legal',
     date: '09 Nov 2026',
     readTime: '4 min de lectura',
-    image: '/galsa-rent/images/anfitriones/step-4-recibe-aprobacion.png',
+    image: '/gls/images/anfitriones/step-4-recibe-aprobacion.png',
     author: 'Legal & Cumplimiento GALSA',
     content: [
       'Uno de los mayores temores al rentar o compartir un auto es no tener reglas claras por escrito. En GALSA Rent cada reserva genera automáticamente un contrato mercantil digital con los datos validados de ambas partes, fechas exactas, cobertura y monto de depósito reembolsable.'
@@ -149,7 +149,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: 'Experiencia GALSA',
     date: '04 Nov 2026',
     readTime: '3 min de lectura',
-    image: '/galsa-rent/images/anfitriones/step-5-recibe-reservas.png',
+    image: '/gls/images/anfitriones/step-5-recibe-reservas.png',
     author: 'Equipo GALSA Rent',
     content: [
       'Cuando llegas a Durango por trabajo o vacaciones, lo último que quieres es perder una hora en mostradores llenando formularios a mano. Por eso diseñamos nuestro punto físico controlado en Blvd. Guadiana, Plaza 450.'
@@ -175,7 +175,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: 'Guías de Flota',
     date: '28 Oct 2026',
     readTime: '5 min de lectura',
-    image: '/galsa-rent/images/anfitriones/step-3-carga-vehiculo.png',
+    image: '/gls/images/anfitriones/step-3-carga-vehiculo.png',
     author: 'Editorial GALSA',
     content: [
       'Elegir la categoría correcta hace toda la diferencia en tu presupuesto y comodidad. Con kilometraje libre incluido en todas las rentas de GALSA, puedes planear rutas por ciudad, autopista o sierra sin cargos extra por distancia.'

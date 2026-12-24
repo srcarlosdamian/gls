@@ -53,8 +53,8 @@ export const App: React.FC = () => {
   const [currentPath, setCurrentPath] = useState<string>(() => {
     if (typeof window !== 'undefined') {
       const p = window.location.pathname.replace(/\/+$/, '') || '/';
-      // Handle github pages subpath /galsa-rent if present
-      return p.replace(/^\/galsa-rent/, '') || '/';
+      // Handle github pages subpath /gls if present
+      return p.replace(/^\/gls/, '') || '/';
     }
     return '/';
   });
@@ -146,8 +146,8 @@ export const App: React.FC = () => {
       }
     }
 
-    const fullUrl = window.location.pathname.startsWith('/galsa-rent') 
-      ? `/galsa-rent${target === '/' ? '' : target}` 
+    const fullUrl = window.location.pathname.startsWith('/gls') 
+      ? `/gls${target === '/' ? '' : target}` 
       : target;
 
     window.history.pushState({}, '', fullUrl);
@@ -159,7 +159,7 @@ export const App: React.FC = () => {
   useEffect(() => {
     const onPopState = () => {
       let p = window.location.pathname.replace(/\/+$/, '') || '/';
-      p = p.replace(/^\/galsa-rent/, '') || '/';
+      p = p.replace(/^\/gls/, '') || '/';
       setCurrentPath(p);
     };
     window.addEventListener('popstate', onPopState);
@@ -472,7 +472,7 @@ export const App: React.FC = () => {
                     <picture>
                       <source
                         media="(max-width: 639px)"
-                        srcSet="/galsa-rent/images/supabase/nocode-1793770120055-0-3434.webp"
+                        srcSet="/gls/images/supabase/nocode-1793770120055-0-3434.webp"
                       />
                       <img
                         src={`${((import.meta as any).env?.BASE_URL || '/').replace(/\/$/, '')}/images/figma-hero.webp`}

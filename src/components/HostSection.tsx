@@ -51,37 +51,37 @@ export const HostSection: React.FC<HostSectionProps> = ({ isFullPage = true, onN
     {
       title: 'Control total',
       description: 'Tú defines precios, disponibilidad y qué reservas aceptas.',
-      image: '/galsa-rent/images/anfitriones/benefit-1-control-total.png',
+      image: '/gls/images/anfitriones/benefit-1-control-total.png',
       icon: Sliders,
     },
     {
       title: 'Pagos a tu cuenta',
       description: 'Cobramos al cliente y te depositamos tu parte en la cuenta que registres.',
-      image: '/galsa-rent/images/anfitriones/benefit-2-pagos.png',
+      image: '/gls/images/anfitriones/benefit-2-pagos.png',
       icon: Award,
     },
     {
       title: 'Seguro y verificación',
       description: 'Cobertura durante la renta y clientes con identidad verificada.',
-      image: '/galsa-rent/images/anfitriones/benefit-3-seguro.png',
+      image: '/gls/images/anfitriones/benefit-3-seguro.png',
       icon: ShieldCheck,
     },
     {
       title: 'Soporte 24/7',
       description: 'Equipo dedicado para anfitriones y asistencia en carretera.',
-      image: '/galsa-rent/images/anfitriones/benefit-4-soporte.png',
+      image: '/gls/images/anfitriones/benefit-4-soporte.png',
       icon: Clock,
     },
     {
       title: 'Tarifa transparente',
       description: 'El 33% de servicio lo paga el cliente. Sin cargos ocultos.',
-      image: '/galsa-rent/images/anfitriones/benefit-5-tarifa.png',
+      image: '/gls/images/anfitriones/benefit-5-tarifa.png',
       icon: Check,
     },
     {
       title: 'Más ocupación',
       description: 'Recomendaciones de precio dinámico según la demanda de tu ciudad.',
-      image: '/galsa-rent/images/anfitriones/benefit-6-ocupacion.png',
+      image: '/gls/images/anfitriones/benefit-6-ocupacion.png',
       icon: ArrowRight,
     },
   ];
@@ -91,59 +91,59 @@ export const HostSection: React.FC<HostSectionProps> = ({ isFullPage = true, onN
       num: 1,
       title: 'Regístrate',
       description: 'Crea tu cuenta de anfitrión con tus datos.',
-      image: '/galsa-rent/images/anfitriones/step-1-registrate.png',
+      image: '/gls/images/anfitriones/step-1-registrate.png',
       icon: UserPlus,
     },
     {
       num: 2,
       title: 'Valida tu identidad',
       description: 'Verificamos tu identidad y documentación.',
-      image: '/galsa-rent/images/anfitriones/step-2-valida-identidad.png',
+      image: '/gls/images/anfitriones/step-2-valida-identidad.png',
       icon: ShieldCheck,
     },
     {
       num: 3,
       title: 'Carga tu vehículo',
       description: 'Sube fotos, documentos y datos del auto.',
-      image: '/galsa-rent/images/anfitriones/step-3-carga-vehiculo.png',
+      image: '/gls/images/anfitriones/step-3-carga-vehiculo.png',
       icon: Car,
     },
     {
       num: 4,
       title: 'Recibe aprobación',
       description: 'GALSA revisa tu vehículo en 24-48 horas.',
-      image: '/galsa-rent/images/anfitriones/step-4-recibe-aprobacion.png',
+      image: '/gls/images/anfitriones/step-4-recibe-aprobacion.png',
       icon: CheckCircle2,
     },
     {
       num: 5,
       title: 'Recibe reservas',
       description: 'Tu auto aparece en el catálogo y empieza a recibir solicitudes.',
-      image: '/galsa-rent/images/anfitriones/step-5-recibe-reservas.png',
+      image: '/gls/images/anfitriones/step-5-recibe-reservas.png',
       icon: CalendarCheck,
     },
     {
       num: 6,
       title: 'Cobra',
       description: 'Recibes tu parte de cada renta en la cuenta que registraste.',
-      image: '/galsa-rent/images/anfitriones/step-6-cobra.png',
+      image: '/gls/images/anfitriones/step-6-cobra.png',
       icon: Wallet,
     },
   ];
 
   const HOW_IT_WORKS_CARDS = [
     {
-      img: '/galsa-rent/images/supabase/nocode-1794388656934-2-gemini_generated_image_s8fcyrs8fcyrs8fc.webp',
+      img: '/gls/images/supabase/nocode-1794388656934-2-gemini_generated_image_s8fcyrs8fcyrs8fc.webp',
       title: 'Publica tu auto',
       description: 'Registra tu vehículo, define tu disponibilidad y elige tu precio con ayuda de nuestro motor de tarifas.',
     },
     {
-      img: '/galsa-rent/images/supabase/nocode-1794388656485-1-gemini_generated_image_jmm2n3jmm2n3jmm2.webp',
+      img: '/gls/images/supabase/nocode-1794388656485-1-gemini_generated_image_jmm2n3jmm2n3jmm2.webp',
       title: 'Aprueba reservas',
       description: 'Clientes verificados solicitan tu auto y tú decides a quién le dices que sí.',
     },
     {
-      img: '/galsa-rent/images/supabase/nocode-1794388655725-0-gemini_generated_image_6uloc56uloc56ulo.webp',
+      img: '/gls/images/supabase/nocode-1794388655725-0-gemini_generated_image_6uloc56uloc56ulo.webp',
       title: 'Cobra tu tarifa',
       description: 'GALSA cobra al cliente la renta más su tarifa de servicio y te deposita tu parte en la cuenta que registres.',
     },
@@ -406,7 +406,7 @@ export const HostSection: React.FC<HostSectionProps> = ({ isFullPage = true, onN
                 </div>
                 <div className="hidden md:col-span-5 md:h-56 md:flex items-end justify-end overflow-hidden">
                   <img
-                    src="/galsa-rent/images/supabase/nocode-1794389847378-0-349394.webp"
+                    src="/gls/images/supabase/nocode-1794389847378-0-349394.webp"
                     alt="Cómo ganar dinero con tu auto en GALSA"
                     className="w-full h-full object-cover object-left-bottom md:object-contain md:object-right-bottom"
                   />
@@ -576,7 +576,7 @@ export const HostSection: React.FC<HostSectionProps> = ({ isFullPage = true, onN
               <div className="w-full lg:w-1/2 flex justify-center lg:justify-end">
                 <div className="relative w-full max-w-[500px] aspect-[16/10] rounded-[20px] sm:rounded-[24px] overflow-hidden bg-slate-100 p-4 sm:p-6 border-0 shadow-none flex items-center justify-center">
                   <img
-                    src="/galsa-rent/images/anfitriones/cta-familia-anfitrion.png"
+                    src="/gls/images/anfitriones/cta-familia-anfitrion.png"
                     alt="Empieza a ganar con tu auto hoy en GALSA Rent"
                     loading="lazy"
                     className="w-full h-full object-contain object-center"

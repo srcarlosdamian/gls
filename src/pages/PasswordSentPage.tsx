@@ -24,7 +24,7 @@ export const PasswordSentPage: React.FC<PasswordSentPageProps> = ({ onNavigate }
         {/* Ilustración hasta arriba */}
         <div className="mb-6 flex justify-center">
           <img
-            src="/galsa-rent/images/supabase/nocode-1793776961458-0-454545.webp"
+            src="/gls/images/supabase/nocode-1793776961458-0-454545.webp"
             alt="Ilustración de correo enviado"
             className="w-48 sm:w-56 h-auto object-contain mx-auto"
           />

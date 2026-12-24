@@ -12,7 +12,7 @@ export const AccountConfirmedPage: React.FC<AccountConfirmedPageProps> = ({ onNa
         <div className="mb-6 flex justify-center">
           <div className="w-36 h-36 sm:w-44 sm:h-44 rounded-3xl bg-[#EEF4FF] flex items-center justify-center p-5 mx-auto">
             <img
-              src="/galsa-rent/images/cuenta/cuenta-confirmada.png"
+              src="/gls/images/cuenta/cuenta-confirmada.png"
               alt="Ilustración de cuenta confirmada"
               className="w-28 h-28 sm:w-32 sm:h-32 object-contain"
             />

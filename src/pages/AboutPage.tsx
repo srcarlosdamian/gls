@@ -63,7 +63,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
               <div className="rounded-[28px] bg-cta-50 p-6 sm:p-8 space-y-6">
                 <div className="aspect-[16/10] w-full flex items-center justify-center overflow-hidden rounded-2xl">
                   <img
-                    src="/galsa-rent/images/nosotros/hero-familia-auto.png"
+                    src="/gls/images/nosotros/hero-familia-auto.png"
                     alt="GALSA Rent movilidad digital en Durango"
                     className="w-full h-full object-contain"
                   />
@@ -117,7 +117,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
             <div className="rounded-2xl border border-edge bg-surface p-6 sm:p-8 space-y-4">
               <div className="w-16 h-16 aspect-square rounded-2xl overflow-hidden bg-slate-100 shrink-0 shadow-none">
                 <img
-                  src="/galsa-rent/images/anfitriones/benefit-5-tarifa.png"
+                  src="/gls/images/anfitriones/benefit-5-tarifa.png"
                   alt="Transparencia total"
                   className="w-full h-full object-cover rounded-2xl"
                 />
@@ -133,7 +133,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
             <div className="rounded-2xl border border-edge bg-surface p-6 sm:p-8 space-y-4">
               <div className="w-16 h-16 aspect-square rounded-2xl overflow-hidden bg-slate-100 shrink-0 shadow-none">
                 <img
-                  src="/galsa-rent/images/anfitriones/benefit-3-seguro.png"
+                  src="/gls/images/anfitriones/benefit-3-seguro.png"
                   alt="Calidad y control riguroso"
                   className="w-full h-full object-cover rounded-2xl"
                 />
@@ -149,7 +149,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
             <div className="rounded-2xl border border-edge bg-surface p-6 sm:p-8 space-y-4">
               <div className="w-16 h-16 aspect-square rounded-2xl overflow-hidden bg-slate-100 shrink-0 shadow-none">
                 <img
-                  src="/galsa-rent/images/anfitriones/benefit-6-ocupacion.png"
+                  src="/gls/images/anfitriones/benefit-6-ocupacion.png"
                   alt="Comunidad y economía local"
                   className="w-full h-full object-cover rounded-2xl"
                 />
@@ -317,7 +317,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
 
             <div className="mt-8 sm:mt-10 flex justify-center">
               <img
-                src="/galsa-rent/images/nosotros/cta-familia-viaje.png"
+                src="/gls/images/nosotros/cta-familia-viaje.png"
                 alt="Familia lista para viajar en Durango con GALSA Rent"
                 loading="lazy"
                 className="w-full max-w-[680px] h-auto object-contain object-bottom block"
